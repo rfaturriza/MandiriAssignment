@@ -327,7 +327,7 @@ fun TrailerRail(
         horizontalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         itemsIndexed(trailers, key = { index, trailer ->
-            trailer.entityId ?: trailer.key ?: index.toString()
+            uniqueItemKey(trailer.entityId ?: trailer.key, index)
         }) { _, trailer ->
             TrailerItem(trailer = trailer, onClick = { onTrailerClick(trailer) })
         }

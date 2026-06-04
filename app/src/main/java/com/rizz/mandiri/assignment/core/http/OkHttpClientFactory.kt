@@ -16,8 +16,8 @@ object OkHttpClientFactory {
     ): OkHttpClient {
 
         val builder = OkHttpClient.Builder()
-            .readTimeout(600, TimeUnit.SECONDS)
-            .connectTimeout(600, TimeUnit.SECONDS)
+            .readTimeout(10, TimeUnit.SECONDS)
+            .connectTimeout(10, TimeUnit.SECONDS)
             .retryOnConnectionFailure(true)
 
         interceptors.forEach {

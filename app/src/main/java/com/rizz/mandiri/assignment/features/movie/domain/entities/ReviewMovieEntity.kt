@@ -12,7 +12,7 @@ data class AuthorDetailsEntity(
     val name: String?,
     val username: String?,
     val avatarPath: String?,
-    val rating: Int?
+    val rating: Double?
 )
 
 data class ReviewResultEntity(

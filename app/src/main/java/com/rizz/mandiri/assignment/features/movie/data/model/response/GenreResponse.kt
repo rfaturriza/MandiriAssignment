@@ -5,7 +5,7 @@ import com.rizz.mandiri.assignment.features.movie.domain.entities.GenreEntity
 
 data class GenreResponse(
     @SerializedName("genres")
-    val gendre: List<Genres>?,
+    val genres: List<Genres>?,
 )
 
 data class Genres(

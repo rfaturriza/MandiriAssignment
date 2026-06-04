@@ -18,17 +18,20 @@ fun YoutubeScreen(
     Box(
         modifier = modifier.fillMaxSize()
     ) {
-        AndroidView(factory = {
-            val view = YouTubePlayerView(it)
-            view.addYouTubePlayerListener(
-                object : AbstractYouTubePlayerListener() {
-                    override fun onReady(youTubePlayer: YouTubePlayer) {
-                        super.onReady(youTubePlayer)
-                        youTubePlayer.cueVideo(videoId, 0f)
-                    }
+        AndroidView(
+            factory = { context ->
+                YouTubePlayerView(context).apply {
+                    addYouTubePlayerListener(
+                        object : AbstractYouTubePlayerListener() {
+                            override fun onReady(youTubePlayer: YouTubePlayer) {
+                                super.onReady(youTubePlayer)
+                                youTubePlayer.cueVideo(videoId, 0f)
+                            }
+                        }
+                    )
                 }
-            )
-            view
-        })
+            },
+            onRelease = { it.release() }
+        )
     }
 }

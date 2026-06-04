@@ -68,7 +68,7 @@ class MovieRepositoryImpl @Inject constructor(private val api: MovieApi) : Movie
 
     override suspend fun getMovieGenre(): Resource<List<GenreEntity>> {
         return when (val res = safeApiCall { api.getGenres() }) {
-            is Resource.Success -> Resource.Success(res.data.gendre?.map { it.toEntity() }
+            is Resource.Success -> Resource.Success(res.data.genres?.map { it.toEntity() }
                 ?: emptyList())
 
             is Resource.Error -> Resource.Error(res.message)
