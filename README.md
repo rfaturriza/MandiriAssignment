@@ -4,9 +4,9 @@ Movie App is a Android Jetpack Compose project designed to provide a modern and 
 
 ## Screenshots
 
-| Genre List | Movie List | Movie Detail | Reviews | Movie Detail YT Player |
-|----------|----------|----------|----------|----------|
-|![1](https://github.com/rfaturriza/movie-app-jetpack-compose/assets/56538058/cea60606-e1e8-4caa-b41f-790f3d787c07)|![2](https://github.com/rfaturriza/movie-app-jetpack-compose/assets/56538058/374429e3-7bd1-4aa8-ad32-f70077394721)|![3](https://github.com/rfaturriza/movie-app-jetpack-compose/assets/56538058/6dc90035-9b11-4eb3-a9eb-d8aa31cf964f)|![4](https://github.com/rfaturriza/movie-app-jetpack-compose/assets/56538058/f0024b3e-a4df-4436-aeca-af013ecdf05f)|![5](https://github.com/rfaturriza/movie-app-jetpack-compose/assets/56538058/a91e16c4-c913-4a98-ba85-2d16c29f2b0a)|
+| Genre List                                                                                                                 | Movie List                                                                                                                 | Movie Detail                                                                                                                 | Reviews                                                                                                                 | Movie Detail YT Player                                                                                                                 |
+|----------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| <img width="200" alt="Genre List" src="https://github.com/user-attachments/assets/ee985c5d-f75f-42c5-aec4-de7bad56913e" /> | <img width="200" alt="Movie List" src="https://github.com/user-attachments/assets/b5a65a85-e840-4095-b434-2fb35112f244" /> | <img width="200" alt="Movie Detail" src="https://github.com/user-attachments/assets/99cdf99b-aa40-4287-b49a-c6d17572b0d5" /> | <img width="200" alt="Reviews" src="https://github.com/user-attachments/assets/648a1dab-efef-41bb-93a2-af70b0df15a2" /> | <img width="200" alt="Movie Detail YT Player" src="https://github.com/user-attachments/assets/8398da4b-9438-40bc-90e5-5afc2151904e" /> |
 
 ## Tech
 - Android Kotlin
@@ -21,7 +21,8 @@ To run this project on your local machine, follow these steps:
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/rfaturriza/movie-app-jetpack-compose.git
+   git clone https://github.com/rfaturriza/MandiriAssignment.git
+   ```
 
 Android Studio will clone the repository to your local machine.
 
