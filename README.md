@@ -8,6 +8,9 @@ Movie App is a Android Jetpack Compose project designed to provide a modern and 
 |----------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
 | <img width="200" alt="Genre List" src="https://github.com/user-attachments/assets/ee985c5d-f75f-42c5-aec4-de7bad56913e" /> | <img width="200" alt="Movie List" src="https://github.com/user-attachments/assets/b5a65a85-e840-4095-b434-2fb35112f244" /> | <img width="200" alt="Movie Detail" src="https://github.com/user-attachments/assets/99cdf99b-aa40-4287-b49a-c6d17572b0d5" /> | <img width="200" alt="Reviews" src="https://github.com/user-attachments/assets/648a1dab-efef-41bb-93a2-af70b0df15a2" /> | <img width="200" alt="Movie Detail YT Player" src="https://github.com/user-attachments/assets/8398da4b-9438-40bc-90e5-5afc2151904e" /> |
 
+## Demo
+<img width="300" alt="ezgif-1d397afa8f370be2" src="https://github.com/user-attachments/assets/85a8cb0e-7415-49f8-8aa6-531e2d7c7dd6" />
+
 ## Tech
 - Android Kotlin
 - Jetpack Compose
